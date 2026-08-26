@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuscaLivro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Site busca de livros Pweb</h1>
+        <p>Pesquise livros pelo título ou nome do autor.</p>
+    </header>
+
+    <main>
+        <section class="pesquisa">
+            <label for="termo">O que você quer procurar?</label>
+            <div class="campo-pesquisa">
+                <input
+                    type="text"
+                    id="termo"
+                    placeholder="Ex.: Dom Casmurro, Machado de Assis..."
+                    autocomplete="off"
+                >
+                <button id="btnBuscar">Buscar</button>
+            </div>
+        </section>
+
+        <p id="mensagem">Digite um livro ou autor para começar.</p>
+        <section id="resultados" class="resultados"></section>
+    </main>
+
+    <footer>
+        <p>Dados fornecidos pela API pública Open Library.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
